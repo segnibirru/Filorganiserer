@@ -1,0 +1,76 @@
+2025-12-03 20:34:05 - INFO - ============================================================
+2025-12-03 20:34:05 - INFO - FILHÅNDTERING STARTET
+2025-12-03 20:34:05 - INFO - Modus: DRY RUN
+2025-12-03 20:34:05 - INFO - ============================================================
+2025-12-03 20:34:05 - INFO - Starter filsortering fra 'test_files'
+2025-12-03 20:34:05 - INFO - Sortering fullført: 0 flyttet, 0 hoppet over
+2025-12-03 20:34:05 - INFO - Starter sletting av filer eldre enn 90 dager fra 'test_files'
+2025-12-03 20:34:05 - INFO - Sletting fullført: 0 slettet, 0 beholdt
+2025-12-03 20:34:05 - INFO - Starter backup fra 'organiserte_filer' til 'backup'
+2025-12-03 20:34:05 - WARNING - Kildemappe 'organiserte_filer' finnes ikke (hopper over backup)
+2025-12-03 20:34:05 - INFO - ============================================================
+2025-12-03 20:34:05 - INFO - FILHÅNDTERING FULLFØRT
+2025-12-03 20:34:05 - INFO - ============================================================
+2025-12-11 01:54:58 - INFO - ============================================================
+2025-12-11 01:54:58 - INFO - FILHÅNDTERING STARTET
+2025-12-11 01:54:58 - INFO - Modus: LIVE
+2025-12-11 01:54:58 - INFO - ============================================================
+2025-12-11 01:54:58 - ERROR - Kildemappe 'test_files' finnes ikke!
+2025-12-11 01:55:47 - INFO - ============================================================
+2025-12-11 01:55:47 - INFO - FILHÅNDTERING STARTET
+2025-12-11 01:55:47 - INFO - Modus: LIVE
+2025-12-11 01:55:47 - INFO - ============================================================
+2025-12-11 01:55:47 - INFO - Starter filsortering fra 'test_files'
+2025-12-11 01:55:47 - INFO - Flyttet 'automatisering.jpg' til 'Bilder/'
+2025-12-11 01:55:47 - INFO - Flyttet 'Automatisert Filhåndteringsverktøy.pdf' til 'Dokumenter/'
+2025-12-11 01:55:47 - INFO - Flyttet 'Jesus appears to seven disciples.docx' til 'Dokumenter/'
+2025-12-11 01:55:47 - INFO - Flyttet 'KI-deklarasjon for Avsluttende prosjekt.pdf' til 'Dokumenter/'
+2025-12-11 01:55:47 - INFO - Flyttet 'Steg for Steg.docx' til 'Dokumenter/'
+2025-12-11 01:55:47 - INFO - Flyttet 'Økonomi.txt' til 'Dokumenter/'
+2025-12-11 01:55:47 - INFO - Sortering fullført: 6 flyttet, 0 hoppet over
+2025-12-11 01:55:47 - INFO - Starter sletting av filer eldre enn 90 dager fra 'test_files'
+2025-12-11 01:55:47 - INFO - Sletting fullført: 0 slettet, 0 beholdt
+2025-12-11 01:55:47 - INFO - Starter backup fra 'organiserte_filer' til 'backup'
+2025-12-11 01:55:47 - INFO - Opprettet backup-mappe 'backup\backup_20251211_015547'
+2025-12-11 01:55:47 - INFO - Kopiert 'Bilder\automatisering.jpg' til backup
+2025-12-11 01:55:47 - INFO - Kopiert 'Dokumenter\Automatisert Filhåndteringsverktøy.pdf' til backup
+2025-12-11 01:55:47 - INFO - Kopiert 'Dokumenter\Jesus appears to seven disciples.docx' til backup
+2025-12-11 01:55:47 - INFO - Kopiert 'Dokumenter\KI-deklarasjon for Avsluttende prosjekt.pdf' til backup
+2025-12-11 01:55:47 - INFO - Kopiert 'Dokumenter\Steg for Steg.docx' til backup
+2025-12-11 01:55:47 - INFO - Kopiert 'Dokumenter\Økonomi.txt' til backup
+2025-12-11 01:55:47 - INFO - Backup fullført: 6 filer, 1.34 MB
+2025-12-11 01:55:47 - INFO - ============================================================
+2025-12-11 01:55:47 - INFO - FILHÅNDTERING FULLFØRT
+2025-12-11 01:55:47 - INFO - ============================================================
+2025-12-12 09:44:08 - INFO - ============================================================
+2025-12-12 09:44:08 - INFO - FILHÅNDTERING STARTET
+2025-12-12 09:44:08 - INFO - Modus: LIVE
+2025-12-12 09:44:08 - INFO - ============================================================
+2025-12-12 09:44:08 - INFO - Starter filsortering fra 'test_files'
+2025-12-12 09:44:08 - INFO - Flyttet '558973105_1100548942234444_2435954187149572794_n.jpg' til 'Bilder/'
+2025-12-12 09:44:08 - INFO - Flyttet 'automatisering.jpg' til 'Bilder/'
+2025-12-12 09:44:08 - INFO - Flyttet 'Automatisert Filhåndteringsverktøy.pdf' til 'Dokumenter/'
+2025-12-12 09:44:08 - INFO - Flyttet 'KI-deklarasjon for Avsluttende prosjekt.pdf' til 'Dokumenter/'
+2025-12-12 09:44:08 - INFO - Flyttet 'LogosSetup.exe' til 'Andre/'
+2025-12-12 09:44:08 - INFO - Flyttet 'Mal - Avsluttende prosjekt.docx' til 'Dokumenter/'
+2025-12-12 09:44:08 - INFO - Flyttet 'Mal - Presentasjon av avsluttende prosjekt.pptx' til 'Dokumenter/'
+2025-12-12 09:44:08 - INFO - Flyttet 'Steg for Steg.docx' til 'Dokumenter/'
+2025-12-12 09:44:08 - INFO - Flyttet 'Økonomi.txt' til 'Dokumenter/'
+2025-12-12 09:44:08 - INFO - Sortering fullført: 9 flyttet, 0 hoppet over
+2025-12-12 09:44:08 - INFO - Starter sletting av filer eldre enn 90 dager fra 'test_files'
+2025-12-12 09:44:08 - INFO - Sletting fullført: 0 slettet, 0 beholdt
+2025-12-12 09:44:08 - INFO - Starter backup fra 'organiserte_filer' til 'backup'
+2025-12-12 09:44:08 - INFO - Opprettet backup-mappe 'backup\backup_20251212_094408'
+2025-12-12 09:44:08 - INFO - Kopiert 'Andre\LogosSetup.exe' til backup
+2025-12-12 09:44:08 - INFO - Kopiert 'Bilder\558973105_1100548942234444_2435954187149572794_n.jpg' til backup
+2025-12-12 09:44:08 - INFO - Kopiert 'Bilder\automatisering.jpg' til backup
+2025-12-12 09:44:08 - INFO - Kopiert 'Dokumenter\Automatisert Filhåndteringsverktøy.pdf' til backup
+2025-12-12 09:44:08 - INFO - Kopiert 'Dokumenter\KI-deklarasjon for Avsluttende prosjekt.pdf' til backup
+2025-12-12 09:44:08 - INFO - Kopiert 'Dokumenter\Mal - Avsluttende prosjekt.docx' til backup
+2025-12-12 09:44:08 - INFO - Kopiert 'Dokumenter\Mal - Presentasjon av avsluttende prosjekt.pptx' til backup
+2025-12-12 09:44:08 - INFO - Kopiert 'Dokumenter\Steg for Steg.docx' til backup
+2025-12-12 09:44:08 - INFO - Kopiert 'Dokumenter\Økonomi.txt' til backup
+2025-12-12 09:44:08 - INFO - Backup fullført: 9 filer, 11.18 MB
+2025-12-12 09:44:08 - INFO - ============================================================
+2025-12-12 09:44:08 - INFO - FILHÅNDTERING FULLFØRT
+2025-12-12 09:44:08 - INFO - ============================================================
